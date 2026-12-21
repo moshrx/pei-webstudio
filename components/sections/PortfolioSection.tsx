@@ -50,8 +50,8 @@ const projects = [
   {
     id: 11,
     title: "Lustrouz Aesthetics",
-    preview: true,
-    link: "https://lustrouz-web.vercel.app/",
+    image: "/assets/projects/lustrouz.png",
+    link: "https://www.lustrouz.com/",
     tag: "Website Design",
     description:
       "A clean, fast website for a Toronto skincare clinic, built to turn visitors into booked appointments.",
