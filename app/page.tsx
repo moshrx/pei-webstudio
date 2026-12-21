@@ -11,6 +11,7 @@ import { CTABanner } from "@/components/sections/CTABanner";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { GeoAuditSection } from "@/components/sections/GeoAuditSection";
+import { PickupAISection } from "@/components/sections/PickupAISection";
 
 export default function HomePage() {
   return (
@@ -20,6 +21,7 @@ export default function HomePage() {
       <HeroSection />
       <StatsSection />
       <FeaturesSection />
+      <PickupAISection />
       <PortfolioSection featured />
       <GeoAuditSection />
       <AboutSection />

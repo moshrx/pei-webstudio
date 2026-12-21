@@ -251,9 +251,9 @@ section[id] { scroll-margin-top: 7rem; }
 .hero-project-shade { position: absolute; inset: 0; background: linear-gradient(180deg,#073d3c55,transparent 45%,#073d3ce0); }
 .hero-project-label { position: absolute; left: 28px; top: 26px; font-size: 10px; text-transform: uppercase; letter-spacing: .13em; }
 .hero-project-title { position: absolute; bottom: 28px; left: 28px; right: 28px; display: flex; justify-content: space-between; align-items: end; font-size: 48px; letter-spacing: -.04em; }
-.hero-audit-card { display: flex; flex-direction: column; justify-content: space-between; padding: 28px; border-radius: 8px; background: #dbe8b7; color: #28321f; transition: background .25s; }
-.hero-audit-card:hover { background: #d0e19f; }
-.audit-orbit { display: grid; place-items: center; width: 116px; height: 116px; border: 1px solid #28321f40; border-radius: 50%; margin: 20px auto; }
+.hero-product-card { display: flex; flex-direction: column; justify-content: space-between; padding: 28px; border-radius: 8px; background: #dbe8b7; color: #28321f; transition: background .25s; }
+.hero-product-card:hover { background: #d0e19f; }
+.product-orbit { display: grid; place-items: center; width: 100px; height: 100px; border: 1px solid #28321f40; border-radius: 50%; margin: 24px 0; background: #28321f08; }
 .hero-caption { display: flex; justify-content: space-between; gap: 16px; margin-top: 16px; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: rgb(var(--body) / .6); }
 .liquid-glass { background: rgb(var(--glass-tint) / var(--glass-fill)); border: 1px solid rgb(var(--body) / .12); box-shadow: none; backdrop-filter: none; }
 .liquid-glass::before { display: none; }
@@ -280,8 +280,8 @@ footer { background: rgb(var(--body) / .025); }
   .hero-bottom-row { flex-direction: column; align-items: start; gap: 24px; margin-bottom: 32px; }
   .hero-projects { grid-template-columns: 1fr; }
   .hero-project { min-height: 320px; }
-  .hero-audit-card { min-height: 300px; }
-  .audit-orbit { margin: 10px 0 10px auto; width: 90px; height: 90px; }
+  .hero-product-card { order: -1; }
+  .product-orbit { width: 76px; height: 76px; }
   .hero-caption { font-size: 8px; }
   .studio-section-heading { grid-template-columns: 1fr; gap: 20px; }
   .service-row { grid-template-columns: 24px 1fr 20px; gap: 16px; }
