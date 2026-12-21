@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowDown, ArrowUpRight, Asterisk, PhoneIncoming } from "lucide-react";
 
 export function HeroSection() {
@@ -8,7 +7,34 @@ export function HeroSection() {
     <div className="hero-heading-row"><h1>Small island.<br /><span className="font-serif-display italic">Big presence.</span></h1><Asterisk className="hero-asterisk" strokeWidth={1} aria-hidden="true" /></div>
     <div className="hero-bottom-row"><p>Thoughtful websites. Useful AI. A clearer path to your next customer. We help ambitious businesses show up and stand out.</p><div className="flex flex-wrap gap-3"><a href="#contact" className="studio-button">Let’s build something <ArrowUpRight size={18} /></a><a href="#portfolio" className="studio-button studio-button-outline">Explore our work <ArrowDown size={17} /></a></div></div>
     <div className="hero-projects">
-      <Link prefetch={false} href="/showcase/pelagic" className="hero-project hero-project-main group"><Image src="/assets/showcase/pelagic-hero.jpg" alt="Pelagic marine technology design concept" fill priority fetchPriority="high" quality={65} sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1279px) 62vw, 760px" className="object-cover transition duration-700 group-hover:scale-105" /><div className="hero-project-shade" /><span className="hero-project-label">01 / Interactive concept</span><div className="hero-project-title"><span>Pelagic<span className="block text-sm font-normal tracking-normal opacity-80">A new current in digital design.</span></span><ArrowUpRight /></div></Link>
+      <a
+        href="https://www.lustrouz.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="hero-project hero-project-main group flex flex-col"
+      >
+        <div className="relative aspect-video w-full overflow-hidden">
+          <Image
+            src="/assets/projects/lustrouz.png"
+            alt="Lustrouz Aesthetics website homepage"
+            fill
+            priority
+            fetchPriority="high"
+            quality={75}
+            sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1279px) 62vw, 760px"
+            className="object-cover object-top transition duration-700 group-hover:scale-105"
+          />
+        </div>
+        <div className="flex flex-1 items-end justify-between gap-4 bg-[#2a211c] p-6 text-[#f6f4ee] sm:p-7">
+          <div>
+            <p className="studio-eyebrow mb-3 text-[#f6f4ee]/70">01 / Client website</p>
+            <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Lustrouz Aesthetics</h2>
+            <p className="mt-2 text-sm text-[#f6f4ee]/80">A refined digital home for a Toronto skincare clinic.</p>
+            <span className="mt-4 block text-xs font-medium text-[#f6f4ee]/80">Visit lustrouz.com<span className="sr-only"> (opens in a new tab)</span></span>
+          </div>
+          <ArrowUpRight className="size-6 shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+        </div>
+      </a>
       <a
         href="https://listedpei.ca/pickupai"
         target="_blank"
